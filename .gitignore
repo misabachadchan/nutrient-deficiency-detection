@@ -1,0 +1,22 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Model checkpoints
+*.h5
+*.ckpt
+
+# Dataset / archives
+archive/
+static_uploads/
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

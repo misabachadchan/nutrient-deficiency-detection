@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeafHealth - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+    <div class="auth-container">
+        <div class="logo">
+            <i class="ri-leaf-line"></i>
+            <span>LeafHealth</span>
+        </div>
+        
+        <div id="forms">
+            <div id="registerForm" style="display:none;">
+                <h2>Create your account</h2>
+                <div class="form-group">
+                    <label for="reg_username">Username</label>
+                    <input type="text" id="reg_username" placeholder="Choose a username" />
+                </div>
+                <div class="form-group">
+                    <label for="reg_email">Email</label>
+                    <input type="email" id="reg_email" placeholder="Enter your email" />
+                </div>
+                <div class="form-group">
+                    <label for="reg_password">Password</label>
+                    <input type="password" id="reg_password" placeholder="Create a password" />
+                </div>
+                <button class="btn btn-primary btn-full" id="registerBtn">
+                    <i class="ri-user-add-line"></i> Create Account
+                </button>
+                <p class="text-center mt-4">
+                    Already have an account? 
+                    <a href="#" id="showLogin">Sign in</a>
+                </p>
+            </div>
+
+            <div id="loginForm">
+                <h2>Welcome back</h2>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter your username" />
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" />
+                </div>
+                <button class="btn btn-primary btn-full" id="loginBtn">
+                    <i class="ri-login-circle-line"></i> Sign in
+                </button>
+                <p class="text-center mt-4">
+                    Don't have an account? 
+                    <a href="#" id="showRegister">Create one</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/common.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeafHealth - Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/fertilizer-cards.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="ri-leaf-line"></i>
+                <span>LeafHealth</span>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link active">
+                    <i class="ri-home-line"></i> Home
+                </a>
+                <a href="history.html" class="nav-link">
+                    <i class="ri-history-line"></i> History
+                </a>
+                <a href="about.html" class="nav-link">
+                    <i class="ri-information-line"></i> About
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <i class="ri-customer-service-line"></i> Contact
+                </a>
+                <button class="btn btn-danger" id="logoutBtn">
+                    <i class="ri-logout-box-line"></i> Logout
+                </button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="dashboard-container">
+            <div class="grid">
+                <div class="stat-card">
+                    <span class="stat-number" id="totalScans">0</span>
+                    <span>Total Scans</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="healthyPercent">0%</span>
+                    <span>Healthy Leaves</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="monthlyScans">0</span>
+                    <span>This Month</span>
+                </div>
+            </div>
+
+            <div class="card upload-card">
+                <h2>Analyze Leaf Image</h2>
+                <p class="text-muted">Upload a clear image of the leaf to analyze its nutrient status</p>
+                
+                <div class="preview-container" id="dropZone">
+                    <input type="file" id="fileInput" accept="image/*" style="display:none" />
+                    <label for="fileInput" class="btn btn-secondary">
+                        <i class="ri-image-add-line"></i> Choose Image
+                    </label>
+                    <p class="text-muted">or drag and drop image here</p>
+                    <img id="preview" alt="Preview" />
+                </div>
+
+                <button class="btn btn-primary" id="predictBtn" style="display:none;">
+                    <i class="ri-search-eye-line"></i> Analyze Image
+                </button>
+                
+                <div class="loader" id="loader"></div>
+                <div class="result-card" id="resultBox"></div>
+            </div>
+        </div>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

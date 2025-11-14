@@ -1,0 +1,1177 @@
+[
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9949,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761209923
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9949,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761209923
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.7346,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761209963
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.7346,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761209963
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.6855,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761210673
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.6855,
+    "fertilizers": [
+      "Urea (46% N) - apply as per soil test",
+      "Compost or FYM to improve N availability"
+    ],
+    "timestamp": 1761210673
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_fresh",
+    "confidence": 0.6287,
+    "fertilizers": [],
+    "timestamp": 1761211400
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_potassium",
+    "confidence": 1.0,
+    "fertilizers": [
+      "Muriate of Potash (MOP)",
+      "Potassium sulfate (if chloride sensitive)"
+    ],
+    "timestamp": 1761211425
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_potassium",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761211842
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_potassium",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761212480,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9998,
+    "fertilizers": [],
+    "timestamp": 1761212511,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288550,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288550
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288550,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288550
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288564,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9992,
+    "fertilizers": [],
+    "timestamp": 1761288564
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9999,
+    "fertilizers": [],
+    "timestamp": 1761288573,
+    "image_path": "static/uploads\\RGB_4.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_fresh",
+    "confidence": 0.9999,
+    "fertilizers": [],
+    "timestamp": 1761288573
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9986,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761288588,
+    "image_path": "static/uploads\\RGB_4.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9986,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761288589
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9989,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761288626,
+    "image_path": "static/uploads\\RGB_29.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9989,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761288626
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9989,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761288753,
+    "image_path": "static/uploads\\RGB_29.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9989,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761288753
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9997,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761288806,
+    "image_path": "static/uploads\\RGB_10.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9997,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761288806
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761289165,
+    "image_path": "static/uploads\\RGB_32.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761289166
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761289229,
+    "image_path": "static/uploads\\RGB_32.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761289229
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.9643,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761292813,
+    "image_path": "static/uploads\\RGB_6.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.9643,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761292813
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9034,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761292857,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9034,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761292858
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9877,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761292881,
+    "image_path": "static/uploads\\RGB_9.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9877,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761292881
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9877,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293070,
+    "image_path": "static/uploads\\RGB_9.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9877,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293070
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9034,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293188,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9034,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293188
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293258,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293258
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293269,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293269
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9986,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293361,
+    "image_path": "static/uploads\\RGB_4.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9986,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293361
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.6548,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293465,
+    "image_path": "static/uploads\\RGB_6.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_nitrogen",
+    "confidence": 0.6548,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761293465
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_potassium",
+    "confidence": 0.9984,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761293489,
+    "image_path": "static/uploads\\RGB_6.JPG"
+  },
+  {
+    "username": "kartik",
+    "predicted_class": "bittergourd_potassium",
+    "confidence": 0.9984,
+    "fertilizers": [
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Muriate of Potash (MOP)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Potassium sulfate (if chloride sensitive)"
+      }
+    ],
+    "timestamp": 1761293489
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9999,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761294179,
+    "image_path": "static/uploads\\RGB_6.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "snakegourd_nitrogen",
+    "confidence": 0.9999,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761294179
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9838,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761294205,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9838,
+    "fertilizers": [
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Muriate of Potash (MOP)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Potassium sulfate (if chloride sensitive)"
+      }
+    ],
+    "timestamp": 1761294205
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_fresh",
+    "confidence": 0.9998,
+    "fertilizers": [],
+    "timestamp": 1761294234,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_fresh",
+    "confidence": 0.9998,
+    "fertilizers": [],
+    "timestamp": 1761294235
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_fresh",
+    "confidence": 0.9998,
+    "fertilizers": [],
+    "timestamp": 1761294239,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_fresh",
+    "confidence": 0.9998,
+    "fertilizers": [],
+    "timestamp": 1761294239
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761373327,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1,
+    "fertilizers": [
+      {
+        "dosage": "2-3 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Apply as soil treatment",
+        "name": "Urea (46% N)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Compost or FYM to improve N availability"
+      }
+    ],
+    "timestamp": 1761373327
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9969,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761545477,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9969,
+    "fertilizers": [
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Muriate of Potash (MOP)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Potassium sulfate (if chloride sensitive)"
+      }
+    ],
+    "timestamp": 1761545477
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9969,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761545478,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9969,
+    "fertilizers": [
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Muriate of Potash (MOP)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Potassium sulfate (if chloride sensitive)"
+      }
+    ],
+    "timestamp": 1761545478
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9838,
+    "fertilizers": [
+      {
+        "name": "Muriate of Potash (MOP)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Potassium sulfate (if chloride sensitive)",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761547325,
+    "image_path": "static/uploads\\RGB_7.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_potassium",
+    "confidence": 0.9838,
+    "fertilizers": [
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Muriate of Potash (MOP)"
+      },
+      {
+        "dosage": "1-2 kg per acre",
+        "frequency": "Every 2-3 weeks during growing season",
+        "method": "Foliar spray recommended",
+        "name": "Potassium sulfate (if chloride sensitive)"
+      }
+    ],
+    "timestamp": 1761547326
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "bittergourd_fresh",
+    "confidence": 0.9142,
+    "fertilizers": [],
+    "timestamp": 1761547376,
+    "image_path": "static/uploads\\RGB_1.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "bittergourd_fresh",
+    "confidence": 0.9142,
+    "fertilizers": [],
+    "timestamp": 1761547376
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 0.9992,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761631892,
+    "image_path": "static/uploads\\RGB_11.JPG"
+  },
+  {
+    "username": "misaba",
+    "predicted_class": "ashgourd_nitrogen",
+    "confidence": 1.0,
+    "fertilizers": [
+      {
+        "name": "Urea (46% N)",
+        "dosage": "2-3 kg per acre",
+        "method": "Apply as soil treatment",
+        "frequency": "Every 2-3 weeks during growing season"
+      },
+      {
+        "name": "Compost or FYM to improve N availability",
+        "dosage": "1-2 kg per acre",
+        "method": "Foliar spray recommended",
+        "frequency": "Every 2-3 weeks during growing season"
+      }
+    ],
+    "timestamp": 1761631921,
+    "image_path": "static/uploads\\RGB_2.JPG"
+  }
+]

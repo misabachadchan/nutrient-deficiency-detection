@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeafHealth - History</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/fertilizer-cards.css">
+    <link rel="stylesheet" href="css/history.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="ri-leaf-line"></i>
+                <span>LeafHealth</span>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html" class="nav-link">
+                    <i class="ri-home-line"></i> Home
+                </a>
+                <a href="history.html" class="nav-link active">
+                    <i class="ri-history-line"></i> History
+                </a>
+                <a href="about.html" class="nav-link">
+                    <i class="ri-information-line"></i> About
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <i class="ri-customer-service-line"></i> Contact
+                </a>
+                <button class="btn btn-danger" id="logoutBtn">
+                    <i class="ri-logout-box-line"></i> Logout
+                </button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="dashboard-container">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Analysis History</h2>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    Loading history...
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    
+    <script src="js/common.js"></script>
+    <script src="js/history.js"></script>
+</body>
+</html>

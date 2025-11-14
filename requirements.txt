@@ -1,0 +1,14 @@
+tensorflow
+keras
+numpy
+pandas
+opencv-python
+flask
+gunicorn
+scikit-learn
+Pillow
+matplotlib
+Werkzeug
+
+
+pip freeze > requirements.txt
